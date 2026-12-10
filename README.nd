@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="om">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#176b3a"><title>Jama'aa Barattoota Muslimaa - Nageellee Booranaa</title>
+<style>
+:root{--green:#176b3a;--deep:#0d4927;--gold:#d8b64c;--bg:#f4f7f3;--ink:#1e2b22;--muted:#66736a;--line:#e1e9e2;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:Arial,sans-serif;color:var(--ink)}button,input,textarea{font:inherit}button{cursor:pointer;border:0}.hidden{display:none!important}.app{max-width:480px;min-height:100vh;margin:auto;background:var(--bg);padding-bottom:76px}.top{background:linear-gradient(135deg,var(--deep),var(--green));color:white;padding:20px 18px 22px;border-radius:0 0 24px 24px}.brand{display:flex;align-items:center;gap:12px}.brand img{width:65px;height:65px;object-fit:contain;background:white;border-radius:50%;padding:3px}.brand h1{font-size:16px;line-height:1.35;margin:0}.brand small{display:block;font-size:11px;opacity:.85;margin-top:5px}.topline{display:flex;justify-content:space-between;align-items:center;margin-top:18px}.topline h2{font-size:19px;margin:0}.pill{font-size:11px;background:#ffffff25;padding:7px 10px;border-radius:30px}.content{padding:16px}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:13px;box-shadow:0 3px 12px #163d1b0a}.card h3{margin:0 0 10px;font-size:16px;color:var(--deep)}.muted{color:var(--muted);font-size:13px;line-height:1.55}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tile{background:white;border:1px solid var(--line);border-radius:14px;padding:14px;text-align:left;min-height:104px;color:var(--ink)}.tile .ico{font-size:23px;display:block;margin-bottom:8px}.tile b{font-size:13px}.tile small{display:block;color:var(--muted);margin-top:4px;font-size:11px}.btn{background:var(--green);color:white;padding:12px 15px;border-radius:11px;font-weight:bold}.btn.alt{background:#eaf3ec;color:var(--deep)}.btn.red{background:#a92e2e}.btn.full{width:100%}.field{margin:10px 0}.field label{display:block;font-size:12px;font-weight:bold;margin-bottom:6px}.field input,.field textarea{width:100%;padding:12px;border:1px solid #d7e1d8;border-radius:10px;background:white;outline-color:var(--green)}textarea{min-height:85px;resize:vertical}.tabs{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(480px,100%);display:flex;background:white;border-top:1px solid var(--line);padding:8px 4px calc(8px + env(safe-area-inset-bottom));z-index:5}.tabs button{flex:1;background:transparent;color:#657269;font-size:10px;padding:5px 2px}.tabs button span{display:block;font-size:19px;margin-bottom:3px}.tabs button.active{color:var(--green);font-weight:bold}.notice{border-left:4px solid var(--gold)}.sector{display:flex;gap:12px;align-items:flex-start}.num{width:34px;height:34px;border-radius:11px;background:#eaf3ec;color:var(--green);display:grid;place-items:center;font-weight:bold;flex:none}.idcard{background:linear-gradient(135deg,#0d4927,#23834b);color:white;border-radius:18px;padding:18px;position:relative;overflow:hidden}.idcard:after{content:'☪';position:absolute;right:8px;bottom:-22px;font-size:100px;color:#ffffff12}.idcard img{width:52px;height:52px;border-radius:50%;background:white;padding:2px;object-fit:contain}.idcard h3{color:white;margin:8px 0}.idcard p{font-size:12px;margin:5px 0}.idnumber{color:#f5df8b;font-weight:bold;letter-spacing:1px}.auth{max-width:440px;margin:28px auto;padding:16px}.authlogo{width:110px;height:110px;object-fit:contain;display:block;margin:12px auto;background:white;border-radius:50%}.auth h2{text-align:center;color:var(--deep);font-size:20px}.center{text-align:center}.small{font-size:11px;color:var(--muted);line-height:1.5}.actions{display:flex;gap:8px;flex-wrap:wrap}.actions button{flex:1}.listitem{padding:12px 0;border-bottom:1px solid var(--line)}.listitem:last-child{border:0}
+
+.member-dashboard{border-top:4px solid var(--gold)}.member-row{display:flex;align-items:center;gap:12px;margin:12px 0}.member-icon{width:42px;height:42px;border-radius:50%;background:#eaf3ec;display:grid;place-items:center;font-size:22px}.member-details{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}.member-details>div{background:#f6f9f6;border-radius:10px;padding:10px;min-width:0}.member-details small{display:block;color:var(--muted);font-size:10px;margin-bottom:5px}.member-details b{font-size:12px;overflow-wrap:anywhere}.admin-stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}.admin-stat{background:#f2f7f2;border:1px solid var(--line);border-radius:12px;padding:13px}.admin-stat small{display:block;color:var(--muted);font-size:11px}.admin-stat b{display:block;color:var(--deep);font-size:25px;margin-top:5px}.admin-date{font-size:11px;color:var(--muted);margin-top:5px}
+.language-bar{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin:10px 0 16px}
+.language-bar button{border:1px solid #d8e5da;background:#fff;color:#174d2c;border-radius:20px;padding:7px 11px;font-size:12px}
+.language-bar button.active{background:#176b3a;color:#fff;border-color:#176b3a;font-weight:bold}
+.top .language-bar{justify-content:flex-end;margin:0 0 12px}
+
+</style></head>
+<body>
+<div class="app" id="app">
+<section id="authView" class="auth">
+<div class="language-bar" aria-label="Choose language">
+  <button type="button" data-language="om" onclick="changeAppLanguage('om')">Afaan Oromoo</button>
+  <button type="button" data-language="en" onclick="changeAppLanguage('en')">English</button>
+  <button type="button" data-language="am" onclick="changeAppLanguage('am')">አማርኛ</button>
+</div>
+<img class="authlogo" src="logo.jpg" alt="Logo Jama'aa">
+<h2>Jama'aa Barattoota Muslimaa</h2><p class="center muted">Magaalaa Nageellee Booranaa</p>
+<div class="card">
+<div id="loginForm"><h3>Seensa (Login)</h3><div class="field"><label>Email</label><input id="loginEmail" type="email" autocomplete="email" placeholder="email kee"></div><div class="field"><label>Password</label><input id="loginPassword" type="password" autocomplete="current-password" placeholder="Password kee"></div><button class="btn full" onclick="login()">Seeni</button><p class="center muted">Account hin qabduu? <a href="#" onclick="showRegister();return false">Galmaa'i</a></p></div>
+<div id="registerForm" class="hidden"><h3>Galmee Miseensaa</h3><div class="field"><label>Maqaa guutuu</label><input id="regName" autocomplete="name" placeholder="Maqaa fi akaakuu"></div><div class="field"><label>Lakkoofsa bilbilaa</label><input id="regPhone" inputmode="tel" placeholder="09xxxxxxxx"></div><div class="field"><label>Email</label><input id="regEmail" type="email" autocomplete="email" placeholder="email kee"></div><div class="field"><label>Password (yoo xiqqaate qubee 6)</label><input id="regPassword" type="password" autocomplete="new-password" placeholder="Password uumi"></div><button class="btn full" onclick="register()">Galmaa'i</button><p class="center muted">Account qabdaa? <a href="#" onclick="showLogin();return false">Seeni</a></p></div>
+</div><p class="small center">Hubachiisa: galmeen Email fi Password Firebase Authentication fayyadama. Odeeffannoon miseensaa Firestore keessatti kuufama.</p></section>
+<section id="mainView" class="hidden">
+<header class="top">
+<div class="language-bar" aria-label="Choose language">
+  <button type="button" data-language="om" onclick="changeAppLanguage('om')">Afaan Oromoo</button>
+  <button type="button" data-language="en" onclick="changeAppLanguage('en')">English</button>
+  <button type="button" data-language="am" onclick="changeAppLanguage('am')">አማርኛ</button>
+</div>
+<div class="brand"><img src="logo.jpg" alt="Logo"><div><h1>Jama'aa Barattoota Muslimaa</h1><small>Magaalaa Nageellee Booranaa</small></div></div><div class="topline"><h2 id="welcome">Baga nagaan dhuftan</h2><span class="pill" id="rolePill">Miseensa</span></div></header>
+<main class="content">
+<div id="homePage"><div class="card"><h3>Assalaamu Alaikum!</h3><p class="muted">Appii Jama'aa Barattoota Muslimaa Magaalaa Nageellee Booranaa keessatti baga nagaan dhuftan. Odeeffannoo, hojii fi beeksisa Jama'aa as irraa hordofaa.</p></div><div class="card member-dashboard"><h3>Dashboard Miseensaa</h3><div class="member-row"><span class="member-icon">👤</span><div><b id="dashName">Maqaa miseensaa</b><div class="muted">Miseensa Jama'aa</div></div></div><div class="member-details"><div><small>Email</small><b id="dashEmail">-</b></div><div><small>Bilbila</small><b id="dashPhone">-</b></div><div><small>ID Miseensummaa</small><b id="dashId">-</b></div><div><small>Seektara</small><b id="dashSector">Hin filatamne</b></div></div><button class="btn alt full" style="margin-top:12px" onclick="page('myid')">ID Miseensummaa Ilaali</button></div><div class="grid"><button class="tile" onclick="page('about')"><span class="ico">🕌</span><b>Waa'ee Jama'aa</b><small>Kaayyoo fi ergama</small></button><button class="tile" onclick="page('sectors')"><span class="ico">📚</span><b>Seektaroota 11</b><small>Hojii fi itti gaafatamummaa</small></button><button class="tile" onclick="page('myid')"><span class="ico">🪪</span><b>ID Koo</b><small>Kaardii miseensummaa</small></button><button class="tile" onclick="page('news')"><span class="ico">🔔</span><b>Beeksisa</b><small>Oduu haaraa</small></button></div><div class="card" style="margin-top:14px"><h3>Beeksisa haaraa</h3><div id="homeNews" class="muted">Ammaaf beeksisni hin jiru.</div></div></div>
+<div id="aboutPage" class="hidden"><div class="card"><h3>Waa'ee Jama'aa</h3><p class="muted">Jama'aan Barattoota Muslimaa Magaalaa Nageellee Booranaa dhaabbata barattoota Muslimaa walitti fiduun beekumsa, naamusa, tokkummaa fi tajaajila hawaasaa cimsuuf hojjetu.</p><h3>Kaayyoo</h3><p class="muted">Barattoota Muslimaa walitti fiduu, barnoota amantii fi barnoota waliigalaa deeggaruu, dargaggoota naamusa gaarii fi itti gaafatamummaa qaban ijaaruu.</p><h3>Ergama</h3><p class="muted">Tokkummaa, beekumsa, tajaajila hawaasaa fi hojii gaarii babal'isuu.</p><p class="small">Ibsi kun jalqabaaf qophaa'e; seenaa fi kaayyoo sirrii dhaabbatichaa booda bakka buusuu dandeessa.</p></div></div>
+<div id="sectorsPage" class="hidden"><div class="card"><h3>Seektaroota Jama'aa 11</h3><p class="muted">Seektaroota Jama'aa 11 fi maqaa isaanii.</p><div id="sectorList"></div></div></div>
+<div id="myidPage" class="hidden"><div class="card"><h3>ID Miseensummaa Koo</h3><div id="myCard"></div><p class="small">ID kun prototype keessatti bilbila kana irratti qofa uumama. ID mirkanaa'aa dhaabbataa argachuuf server/database barbaachisa.</p><button class="btn alt full" onclick="window.print()">Print / Save PDF</button></div></div>
+<div id="newsPage" class="hidden"><div class="card"><h3>Beeksisa fi Oduu</h3><div id="allNews" class="muted">Beeksisni hin jiru.</div></div></div>
+<div id="adminPage" class="hidden"><div class="card"><h3>Bulchiinsa (Admin)</h3><p class="muted">Admin mirgi isaa Firestore admins/{uid} keessatti mirkanaa'e qofatu beeksisa maxxansuu fi haquu danda'a. Beeksisni Firestore keessatti kuufama.</p><div class="field"><label>Mata duree beeksisaa</label><input id="newsTitle" placeholder="Mata duree"></div><div class="field"><label>Ibsa beeksisaa</label><textarea id="newsText" placeholder="Oduu ykn beeksisa barreessi"></textarea></div><div class="field"><label>Suuraa beeksisaa (URL)</label><input id="newsImage" placeholder="https://... (yoo jiraate)"></div><button class="btn full" onclick="publishNews()">Beeksisa maxxansi</button></div><div class="card"><h3>Cuunfaa Galmee Miseensotaa</h3><div class="admin-stats"><div class="admin-stat"><small>Baay'ina miseensota hunda</small><b id="adminTotalMembers">-</b></div><div class="admin-stat"><small>Har'a kan galmaa'an</small><b id="adminTodayMembers">-</b></div></div><p class="small" id="adminStatsUpdated">Odeeffannoo Firebase irraa fe'ama.</p></div><div class="card"><h3>Miseensota galmaa'an fi guyyaa galmee</h3><div id="memberList" class="muted"></div></div><div class="card"><h3>Seektara Miseensaaf Ramadi</h3><p class="muted">Miseensa filadhu; seektara isaaf ramadi. Jijjiirraan kun Firebase keessatti kuufama.</p><div id="adminMembersList" class="muted">Miseensota fe'aa...</div></div><div class="card"><h3>Bulchaa amma seene</h3><p class="muted" id="adminName"></p><button class="btn red full" onclick="logout()">Ba'i</button></div></div>
+</main></section>
+<nav class="tabs hidden" id="tabs"><button class="active" data-page="home" onclick="page('home')"><span>⌂</span>Mana</button><button data-page="about" onclick="page('about')"><span>🕌</span>Jama'aa</button><button data-page="sectors" onclick="page('sectors')"><span>📚</span>Seektara</button><button data-page="news" onclick="page('news')"><span>🔔</span>Oduu</button><button data-page="admin" id="adminTab" class="hidden" onclick="page('admin')"><span>⚙️</span>Admin</button></nav>
+</div>
+<script>
+const $=id=>document.getElementById(id);const read=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};const save=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
+let current=null;
+window.setCurrentMember = user => { current = user; };
+const admins=[]; // Bulchitoonni demo nageenyaaf haqamaniiru.
+function showRegister(){$('loginForm').classList.add('hidden');$('registerForm').classList.remove('hidden')};function showLogin(){$('registerForm').classList.add('hidden');$('loginForm').classList.remove('hidden')}
+function register(){if(window.firebaseRegister)window.firebaseRegister();else alert('Firebase hin jalqabne. Internet ilaali.')}
+function login(){if(window.firebaseLogin)window.firebaseLogin();else alert('Firebase hin jalqabne. Internet ilaali.')}
+function renderDashboard(){if(!current)return;$('dashName').textContent=current.name||'-';$('dashEmail').textContent=current.email||'-';$('dashPhone').textContent=current.phone||'-';$('dashId').textContent=current.id||'-';$('dashSector').textContent=current.sector||'Hin filatamne'}
+function enter(){$('authView').classList.add('hidden');$('mainView').classList.remove('hidden');$('tabs').classList.remove('hidden');$('welcome').textContent='Baga nagaan dhuftan, '+current.name.split(' ')[0];$('rolePill').textContent=current.role==='admin'?'Admin':'Miseensa';$('adminTab').classList.toggle('hidden',current.role!=='admin');$('adminName').textContent=current.name;render();page('home')}
+function logout(){if(window.firebaseLogout)window.firebaseLogout();current=null;$('mainView').classList.add('hidden');$('tabs').classList.add('hidden');$('authView').classList.remove('hidden');$('loginPassword').value=''}
+const sectorNames=[
+'Amiiraa Waliigalaa',
+'Itti Aanaa Amiiraa',
+'Barreessaa',
+'Seektara Barnootaa (Academic)',
+'Seektara Da\'waa fi Irshaadaa',
+'Seektara Qabeenya Maallaqaa (Baytul Maal)',
+'Seektara Hawaasummaa (Ziyaaraa)',
+'Seektara Mana Kitaabaa (Library)',
+'Seektara Eegumsa Naannoo (Supportive)',
+'Seektara Gorsaa',
+'Seektara Og-barruu'
+];
+function page(p){if(p==='admin'&&current?.role!=='admin'){alert('Admin qofa seenuu danda\'a.');p='home'}['home','about','sectors','myid','news','admin'].forEach(x=>$(x+'Page').classList.toggle('hidden',x!==p));document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('active',b.dataset.page===p));if(p==='myid')renderID();if(p==='admin'&&window.loadAdminMembers)window.loadAdminMembers()}
+function render(){renderDashboard();let s='';sectorNames.forEach((name,i)=>s+=`<div class="listitem sector"><div class="num">${i+1}</div><div><b>${name}</b><div class="muted">Seektara ${i+1}ffaa</div></div></div>`);$('sectorList').innerHTML=s;renderNews();renderMembers();if(window.applyAppLanguage)applyAppLanguage()}
+function renderID(){if(current.role==='admin'){$('myCard').innerHTML='<p class="muted">Admin ID miseensummaa hin qabu.</p>';return}$('myCard').innerHTML=`<div class="idcard"><img src="logo.jpg"><div style="font-size:11px;margin-top:8px">JAMA'AA BARATTOOTA MUSLIMAA</div><h3>${escapeHtml(current.name)}</h3><p>Magaalaa Nageellee Booranaa</p><p class="idnumber">${current.id}</p><p>Bilbila: ${current.phone}</p><p>Miseensa Jama'aa</p></div>`}
+function escapeHtml(v){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function publishNews(){if(window.firebasePublishNews)window.firebasePublishNews();else alert('Firebase hin jalqabne.');}
+function renderNews(){if(window.firebaseLoadNews)window.firebaseLoadNews();else{$('allNews').textContent='Firebase hin jalqabne.';$('homeNews').textContent='Beeksisa argachuuf seeni.';}}
+function renderMembers(){$('memberList').textContent='Miseensota galmaa\'an tarree armaan gadii keessatti Firebase irraa fe\'amu.';if(window.applyAppLanguage)applyAppLanguage()}
+</script>
+<script>
+/* App interface translations. Member-written announcements/names remain as entered. */
+const APP_TRANSLATIONS = {
+  en: {
+    "Seensa (Login)":"Login",
+    "Lakkoofsa bilbilaa":"Phone number",
+    "PIN":"PIN",
+    "Seeni":"Log in",
+    "Account hin qabduu?":"Don't have an account?",
+    "Galmaa'i":"Register",
+    "Galmee Miseensaa":"Member registration",
+    "Maqaa guutuu":"Full name",
+    "PIN (lakkoofsa 4 ol)":"PIN (at least 4 digits)",
+    "Account qabdaa?":"Already have an account?",
+    "Hubachiisa: galmeen Email fi Password Firebase Authentication fayyadama. Odeeffannoon miseensaa Firestore keessatti kuufama.":"Notice: this is an HTML prototype. Data is stored only on this device; login is not secure.",
+    "Baga nagaan dhuftan":"Welcome",
+    "Miseensa":"Member",
+    "Assalaamu Alaikum!":"Assalaamu Alaikum!",
+    "Appii Jama'aa Barattoota Muslimaa Magaalaa Nageellee Booranaa keessatti baga nagaan dhuftan. Odeeffannoo, hojii fi beeksisa Jama'aa as irraa hordofaa.":"Welcome to the Nageellee Borana Muslim Students Association app. Follow association information, activities and announcements here.",
+    "Waa'ee Jama'aa":"About the Association",
+    "Kaayyoo fi ergama":"Goals and mission",
+    "Seektaroota 11":"11 sectors",
+    "Hojii fi itti gaafatamummaa":"Activities and responsibilities",
+    "ID Koo":"My ID",
+    "Kaardii miseensummaa":"Membership card",
+    "Beeksisa":"Announcements",
+    "Oduu haaraa":"Latest news",
+    "Beeksisa haaraa":"Latest announcement",
+    "Ammaaf beeksisni hin jiru.":"There are no announcements yet.",
+    "Kaayyoo":"Goals",
+    "Barattoota Muslimaa walitti fiduu, barnoota amantii fi barnoota waliigalaa deeggaruu, dargaggoota naamusa gaarii fi itti gaafatamummaa qaban ijaaruu.":"To unite Muslim students, support religious and general education, and develop responsible young people with good character.",
+    "Ergama":"Mission",
+    "Tokkummaa, beekumsa, tajaajila hawaasaa fi hojii gaarii babal'isuu.":"To promote unity, knowledge, community service and good works.",
+    "Seektaroota Jama'aa 11":"The Association's 11 sectors",
+    "Seektaroota Jama'aa 11 fi maqaa isaanii.":"The Association's 11 sectors and their names.",
+    "ID Miseensummaa Koo":"My membership ID",
+    "ID kun prototype keessatti bilbila kana irratti qofa uumama. ID mirkanaa'aa dhaabbataa argachuuf server/database barbaachisa.":"This ID is generated only on this device in this prototype. A permanent verified ID requires a server/database.",
+    "Print / Save PDF":"Print / Save PDF",
+    "Beeksisa fi Oduu":"Announcements and news",
+    "Beeksisni hin jiru.":"There are no announcements.",
+    "Bulchiinsa (Admin)":"Administration (Admin)",
+    "Bulchitoonni lama fakkeenya kana keessatti mirga maxxansuu qabu. Kun nageenya serverii hin qabu.":"The two sample administrators can publish in this prototype. This does not have server-side security.",
+    "Mata duree beeksisaa":"Announcement title",
+    "Ibsa beeksisaa":"Announcement message",
+    "Suuraa beeksisaa (URL)":"Announcement image (URL)",
+    "Beeksisa maxxansi":"Publish announcement",
+    "Miseensota galmaa'an":"Registered members",
+    "Bulchaa amma seene":"Currently signed-in administrator",    "Bulchaa amma seene":"Currently signed-in administrator",
+    "Ba'i":"Log out",
+    "Mana":"Home",
+    "Jama'aa":"Association",
+    "Seektara":"Sector",
+    "Oduu":"News",
+    "Maqaa fi akaakuu":"Full name",
+    "PIN kee":"Your PIN",
+    "PIN uumi":"Create a PIN",
+    "Mata duree":"Title",
+    "Oduu ykn beeksisa barreessi":"Write news or an announcement",
+    "https://... (yoo jiraate)":"https://... (if available)",
+    "Bilbila:":"Phone:",
+    "Miseensa Jama'aa":"Association member",
+    "Seektara ":"Sector ",
+    "Amiiraa Waliigalaa":"General Amir",
+    "Itti Aanaa Amiiraa":"Deputy Amir",
+    "Barreessaa":"Secretary",
+    "Seektara Barnootaa (Academic)":"Academic Sector",
+    "Seektara Da'waa fi Irshaadaa":"Da'wah and Guidance Sector",
+    "Seektara Qabeenya Maallaqaa (Baytul Maal)":"Finance Sector (Baytul Maal)",
+    "Seektara Hawaasummaa (Ziyaaraa)":"Social Affairs Sector (Visits)",
+    "Seektara Mana Kitaabaa (Library)":"Library Sector",
+    "Seektara Eegumsa Naannoo (Supportive)":"Environmental Protection Sector",
+    "Seektara Gorsaa":"Advisory Sector",
+    "Seektara Og-barruu":"Literature Sector",
+    "ffaa":""
+  },
+  am: {
+    "Seensa (Login)":"መግቢያ",
+    "Lakkoofsa bilbilaa":"ስልክ ቁጥር",
+    "PIN":"ፒን",
+    "Seeni":"ግባ",
+    "Account hin qabduu?":"መለያ የለዎትም?",
+    "Galmaa'i":"ይመዝገቡ",
+    "Galmee Miseensaa":"የአባልነት ምዝገባ",
+    "Maqaa guutuu":"ሙሉ ስም",
+    "PIN (lakkoofsa 4 ol)":"ፒን (ቢያንስ 4 አሃዞች)",
+    "Account qabdaa?":"መለያ አለዎት?",
+    "Hubachiisa: galmeen Email fi Password Firebase Authentication fayyadama. Odeeffannoon miseensaa Firestore keessatti kuufama.":"ማስታወሻ፦ ይህ የHTML ሙከራ ስሪት ነው። መረጃው በዚህ ስልክ ላይ ብቻ ይቀመጣል፤ መግቢያው ደህንነቱ የተጠበቀ አይደለም።",
+    "Baga nagaan dhuftan":"እንኳን ደህና መጡ",
+    "Miseensa":"አባል",
+    "Assalaamu Alaikum!":"السلام عليكم!",
+    "Appii Jama'aa Barattoota Muslimaa Magaalaa Nageellee Booranaa keessatti baga nagaan dhuftan. Odeeffannoo, hojii fi beeksisa Jama'aa as irraa hordofaa.":"ወደ ነገሌ ቦረና የሙስሊም ተማሪዎች ማህበር መተግበሪያ እንኳን በደህና መጡ። የማህበሩን መረጃ፣ እንቅስቃሴና ማስታወቂያ እዚህ ይከታተሉ።",
+    "Waa'ee Jama'aa":"ስለ ማህበሩ",
+    "Kaayyoo fi ergama":"ዓላማና ተልዕኮ",
+    "Seektaroota 11":"11 ዘርፎች",
+    "Hojii fi itti gaafatamummaa":"ሥራና ኃላፊነቶች",
+    "ID Koo":"የእኔ መታወቂያ",
+    "Kaardii miseensummaa":"የአባልነት ካርድ",
+    "Beeksisa":"ማስታወቂያ",
+    "Oduu haaraa":"አዲስ ዜና",
+    "Beeksisa haaraa":"አዲስ ማስታወቂያ",
+    "Ammaaf beeksisni hin jiru.":"ለጊዜው ማስታወቂያ የለም።",
+    "Kaayyoo":"ዓላማ",
+    "Barattoota Muslimaa walitti fiduu, barnoota amantii fi barnoota waliigalaa deeggaruu, dargaggoota naamusa gaarii fi itti gaafatamummaa qaban ijaaruu.":"ሙስሊም ተማሪዎችን ማሰባሰብ፣ የሃይማኖትና አጠቃላይ ትምህርትን መደገፍ፣ ጥሩ ሥነ ምግባርና ኃላፊነት ያላቸውን ወጣቶች ማበረታታት።",
+    "Ergama":"ተልዕኮ",
+    "Tokkummaa, beekumsa, tajaajila hawaasaa fi hojii gaarii babal'isuu.":"አንድነትን፣ እውቀትን፣ የማህበረሰብ አገልግሎትንና መልካም ሥራን ማስፋፋት።",
+    "Seektaroota Jama'aa 11":"የማህበሩ 11 ዘርፎች",
+    "Seektaroota Jama'aa 11 fi maqaa isaanii.":"የማህበሩ 11 ዘርፎችና ስሞቻቸው።",
+    "ID Miseensummaa Koo":"የአባልነት መታወቂያዬ",
+    "ID kun prototype keessatti bilbila kana irratti qofa uumama. ID mirkanaa'aa dhaabbataa argachuuf server/database barbaachisa.":"ይህ መታወቂያ በዚህ የሙከራ ስሪት በዚህ ስልክ ላይ ብቻ ይፈጠራል። ቋሚና የተረጋገጠ መታወቂያ ለማግኘት ሰርቨር/ዳታቤዝ ያስፈልጋል።",
+    "Print / Save PDF":"አትም / PDF አስቀምጥ",
+    "Beeksisa fi Oduu":"ማስታወቂያና ዜና",
+    "Beeksisni hin jiru.":"ማስታወቂያ የለም።",
+    "Bulchiinsa (Admin)":"አስተዳደር",
+    "Bulchitoonni lama fakkeenya kana keessatti mirga maxxansuu qabu. Kun nageenya serverii hin qabu.":"በዚህ የሙከራ ስሪት ሁለቱ አስተዳዳሪዎች ማስታወቂያ ማተም ይችላሉ። ይህ የሰርቨር ደህንነት የለውም።",
+    "Mata duree beeksisaa":"የማስታወቂያ ርዕስ",
+    "Ibsa beeksisaa":"የማስታወቂያ መልዕክት",
+    "Suuraa beeksisaa (URL)":"የማስታወቂያ ምስል (URL)",
+    "Beeksisa maxxansi":"ማስታወቂያ አትም",
+    "Miseensota galmaa'an":"የተመዘገቡ አባላት",
+    "Bulchaa amma seene":"አሁን የገባው አስተዳዳሪ",
+    "Ba'i":"ውጣ",
+    "Mana":"መነሻ",
+    "Jama'aa":"ማህበሩ",
+    "Seektara":"ዘርፍ",
+    "Oduu":"ዜና",
+    "Maqaa fi akaakuu":"ሙሉ ስም",
+    "PIN kee":"የእርስዎ ፒን",
+    "PIN uumi":"ፒን ይፍጠሩ",
+    "Mata duree":"ርዕስ",
+    "Oduu ykn beeksisa barreessi":"ዜና ወይም ማስታወቂያ ይጻፉ",
+    "https://... (yoo jiraate)":"https://... (ካለ)",
+    "Bilbila:":"ስልክ:",
+    "Miseensa Jama'aa":"የማህበሩ አባል",
+    "Seektara ":"ዘርፍ ",
+    "Amiiraa Waliigalaa":"ዋና አሚር",
+    "Itti Aanaa Amiiraa":"ምክትል አሚር",
+    "Barreessaa":"ጸሐፊ",
+    "Seektara Barnootaa (Academic)":"የትምህርት ዘርፍ",
+    "Seektara Da'waa fi Irshaadaa":"የዳዕዋና መመሪያ ዘርፍ",
+    "Seektara Qabeenya Maallaqaa (Baytul Maal)":"የገንዘብ ዘርፍ (በይተል ማል)",
+    "Seektara Hawaasummaa (Ziyaaraa)":"የማህበራዊ ጉዳይ ዘርፍ",
+    "Seektara Mana Kitaabaa (Library)":"የቤተ መጻሕፍት ዘርፍ",
+    "Seektara Eegumsa Naannoo (Supportive)":"የአካባቢ ጥበቃ ዘርፍ",
+    "Seektara Gorsaa":"የምክር ዘርፍ",
+    "Seektara Og-barruu":"የሥነ ጽሑፍ ዘርፍ",
+    "ffaa":""
+  }
+};
+
+
+APP_TRANSLATIONS.en["Email"] = "Email";
+APP_TRANSLATIONS.en["Password"] = "Password";
+APP_TRANSLATIONS.en["Password (yoo xiqqaate qubee 6)"] = "Password (at least 6 characters)";
+APP_TRANSLATIONS.en["email kee"] = "Your email";
+APP_TRANSLATIONS.en["Password kee"] = "Your password";
+APP_TRANSLATIONS.en["Password uumi"] = "Create a password";
+APP_TRANSLATIONS.en["Hubachiisa: galmeen Email fi Password Firebase Authentication fayyadama. Odeeffannoon miseensaa Firestore keessatti kuufama."] = "Notice: registration uses Firebase Authentication. Member information is stored in Firestore.";
+APP_TRANSLATIONS.am["Email"] = "ኢሜይል";
+APP_TRANSLATIONS.am["Password"] = "የይለፍ ቃል";
+APP_TRANSLATIONS.am["Password (yoo xiqqaate qubee 6)"] = "የይለፍ ቃል (ቢያንስ 6 ቁምፊ)";
+APP_TRANSLATIONS.am["email kee"] = "ኢሜይልዎ";
+APP_TRANSLATIONS.am["Password kee"] = "የይለፍ ቃልዎ";
+APP_TRANSLATIONS.am["Password uumi"] = "የይለፍ ቃል ይፍጠሩ";
+APP_TRANSLATIONS.am["Hubachiisa: galmeen Email fi Password Firebase Authentication fayyadama. Odeeffannoon miseensaa Firestore keessatti kuufama."] = "ማስታወሻ፦ ምዝገባው Firebase Authentication ይጠቀማል። የአባላት መረጃ በFirestore ይቀመጣል።";
+
+let appLanguage = localStorage.getItem("jbm_language") || "om";
+
+function translateText(original, lang) {
+  if (lang === "om") return original;
+  const dict = APP_TRANSLATIONS[lang] || {};
+  let result = original;
+  Object.keys(dict).sort((a,b)=>b.length-a.length).forEach(key=>{
+    result = result.split(key).join(dict[key]);
+  });
+  return result;
+}
+
+function changeAppLanguage(lang) {
+  if (!["om","en","am"].includes(lang)) return;
+  appLanguage = lang;
+  localStorage.setItem("jbm_language", lang);
+  applyAppLanguage();
+}
+
+function applyAppLanguage() {
+  const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  let node;
+  while ((node = walker.nextNode())) {
+    if (!node.parentElement || node.parentElement.closest("script,style")) continue;
+    if (node.__jbmOriginalText === undefined) node.__jbmOriginalText = node.nodeValue;
+    node.nodeValue = translateText(node.__jbmOriginalText, appLanguage);
+  }
+
+  document.querySelectorAll("input[placeholder],textarea[placeholder]").forEach(el=>{
+    if (el.__jbmOriginalPlaceholder === undefined) el.__jbmOriginalPlaceholder = el.placeholder;
+    el.placeholder = translateText(el.__jbmOriginalPlaceholder, appLanguage);
+  });
+
+  document.querySelectorAll("[data-language]").forEach(btn=>{
+    btn.classList.toggle("active", btn.dataset.language === appLanguage);
+    btn.setAttribute("aria-pressed", btn.dataset.language === appLanguage ? "true" : "false");
+  });
+
+  document.documentElement.lang = appLanguage;
+  document.title = translateText("Jama'aa Barattoota Muslimaa - Nageellee Booranaa", appLanguage);
+}
+
+document.addEventListener("DOMContentLoaded", applyAppLanguage);
+const oldRender = window.render;
+if (typeof oldRender === "function") {
+  window.render = function(){ oldRender(); applyAppLanguage(); };
+}
+</script>
+
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+import { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, signOut } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+import { initializeFirestore, doc, setDoc, getDoc, getDocs, collection, updateDoc, addDoc, deleteDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyDTzagtavwHSA98iK9b6nDQdST0CLapC0A",
+  authDomain: "jama-aa-barattoota-muslimaa.firebaseapp.com",
+  projectId: "jama-aa-barattoota-muslimaa",
+  storageBucket: "jama-aa-barattoota-muslimaa.firebasestorage.app",
+  messagingSenderId: "90638527768",
+  appId: "1:90638527768:web:2e481e6ec6342f2590c26d",
+  measurementId: "G-TF96REN8WL"
+};
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+// Long polling can improve Firestore connectivity on some mobile networks.
+const db = initializeFirestore(app, { experimentalForceLongPolling: true });
+
+function firebaseErrorText(error) {
+  const code = error?.code || "";
+  if (!navigator.onLine || code.includes("network") || code === "unavailable") {
+    return "Firebase waliin qunnamtiin hin milkoofne. Data/internet kee ilaali; yoo internet jiraate appii kana Chrome keessatti irra deebi'i bani.";
+  }
+  if (code === "permission-denied") {
+    return "Firebase Rules hayyama hin kennine. Firestore Rules ilaali.";
+  }
+  if (code === "failed-precondition") {
+    return "Firestore qophaa'uu qaba. Firebase Console keessatti Firestore Database jiraachuu mirkaneessi.";
+  }
+  return error?.message || "Dogoggorri hin beekamne uumame.";
+}
+
+// Admin mirga isaa Firestore admins/{uid} document irraa mirkaneessa.
+async function isCurrentUserAdmin(user = auth.currentUser) {
+  if (!user) return false;
+  const adminDoc = await getDoc(doc(db, "admins", user.uid));
+  return adminDoc.exists() && adminDoc.data().active === true;
+}
+
+window.firebaseRegister = async function () {
+  const name = document.getElementById("regName").value.trim();
+  const phone = document.getElementById("regPhone").value.trim();
+  const email = document.getElementById("regEmail").value.trim().toLowerCase();
+  const password = document.getElementById("regPassword").value;
+  if (!name || !/^09\d{8}$/.test(phone) || !email || password.length < 6) {
+    alert("Maqaa, bilbila 09xxxxxxxx, email sirrii fi password yoo xiqqaate qubee 6 galchi.");
+    return;
+  }
+  try {
+    const credential = await createUserWithEmailAndPassword(auth, email, password);
+    const uid = credential.user.uid;
+    // Match the published Firestore Rules exactly: fullName, phone, email, sector, createdAt.
+    const profile = {
+      fullName: name,
+      phone: phone,
+      email: credential.user.email,
+      sector: "Hin filatamne",
+      createdAt: serverTimestamp()
+    };
+    await setDoc(doc(db, "members", uid), profile);
+    const memberId = "JBM-" + uid.slice(0, 7).toUpperCase();
+    alert("Galmeen milkaa'e! ID miseensummaa kee: " + memberId);
+    document.getElementById("loginEmail").value = email;
+    document.getElementById("loginPassword").value = "";
+    document.getElementById("regPassword").value = "";
+    document.getElementById("registerForm").classList.add("hidden");
+    document.getElementById("loginForm").classList.remove("hidden");
+  } catch (error) {
+    console.error(error);
+    const messages = {
+      "auth/email-already-in-use": "Email kanaan account duraan jira.",
+      "auth/invalid-email": "Email sirrii galchi.",
+      "auth/weak-password": "Password yoo xiqqaate qubee 6 qabaachuu qaba.",
+      "auth/network-request-failed": "Firebase waliin qunnamtiin hin milkoofne. Data/internet kee ilaali.",
+      "permission-denied": "Firestore Rules hayyama hin kennine. Seera database ilaali."
+    };
+    alert(messages[error.code] || ("Galmeen hin milkoofne: " + firebaseErrorText(error)));
+  }
+};
+
+window.firebaseLogin = async function () {
+  const email = document.getElementById("loginEmail").value.trim().toLowerCase();
+  const password = document.getElementById("loginPassword").value;
+  if (!email || !password) { alert("Email fi Password galchi."); return; }
+  try {
+    const credential = await signInWithEmailAndPassword(auth, email, password);
+    const snap = await getDoc(doc(db, "members", credential.user.uid));
+    if (!snap.exists()) {
+      await signOut(auth);
+      alert("Galmeen miseensummaa Firestore keessatti hin argamne. Bulchaa qunnami.");
+      return;
+    }
+    const data = snap.data();
+    // Admin privilege is read from a Firestore document created manually by the project owner.
+    const isAdmin = await isCurrentUserAdmin(credential.user);
+    const signedInMember = {
+      uid: credential.user.uid, name: data.fullName || credential.user.email,
+      phone: data.phone || "", email: credential.user.email, sector: data.sector || "Hin filatamne",
+      id: "JBM-" + credential.user.uid.slice(0, 7).toUpperCase(), role: isAdmin ? "admin" : "member"
+    };
+    window.setCurrentMember(signedInMember);
+    document.getElementById("authView").classList.add("hidden");
+    document.getElementById("mainView").classList.remove("hidden");
+    document.getElementById("tabs").classList.remove("hidden");
+    document.getElementById("welcome").textContent = "Baga nagaan dhuftan, " + signedInMember.name.split(" ")[0];
+    document.getElementById("rolePill").textContent = "Miseensa";
+    document.getElementById("adminTab").classList.toggle("hidden", !isAdmin);
+    document.getElementById("adminName").textContent = isAdmin ? signedInMember.email : "";
+    document.getElementById("rolePill").textContent = isAdmin ? "Admin" : "Miseensa";
+    if (typeof window.render === "function") window.render();
+    if (typeof window.page === "function") window.page("home");
+  } catch (error) {
+    console.error(error);
+    const messages = {
+      "auth/invalid-credential": "Email ykn Password sirrii miti.",
+      "auth/user-not-found": "Account kanaan hin argamne. Dura galmaa'i.",
+      "auth/wrong-password": "Password sirrii miti.",
+      "auth/too-many-requests": "Yaalii baay'ee taasifte. Yeroo muraasa booda yaali.",
+      "auth/network-request-failed": "Firebase waliin qunnamtiin hin milkoofne. Data/internet kee ilaali."
+    };
+    alert(messages[error.code] || ("Seenuun hin milkoofne: " + firebaseErrorText(error)));
+  }
+};
+
+const allowedSectors = [
+  "Amiiraa Waliigalaa",
+  "Itti Aanaa Amiiraa",
+  "Barreessaa",
+  "Seektara Barnootaa (Academic)",
+  "Seektara Da'waa fi Irshaadaa",
+  "Seektara Qabeenya Maallaqaa (Baytul Maal)",
+  "Seektara Hawaasummaa (Ziyaaraa)",
+  "Seektara Mana Kitaabaa (Library)",
+  "Seektara Eegumsa Naannoo (Supportive)",
+  "Seektara Gorsaa",
+  "Seektara Og-barruu"
+];
+
+window.loadAdminMembers = async function () {
+  const target = document.getElementById("adminMembersList");
+  if (!target) return;
+  const user = auth.currentUser;
+  if (!user) { target.textContent = "Maaloo irra deebi'ii seeni."; return; }
+  try {
+    if (!(await isCurrentUserAdmin(user))) {
+      target.textContent = "Mirgi admin hin mirkanoofne.";
+      return;
+    }
+    target.textContent = "Miseensota fe'aa...";
+    const result = await getDocs(collection(db, "members"));
+    const memberList = document.getElementById("memberList");
+    const escMember = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+    const members = result.docs.map(d => ({ id: d.id, ...d.data() }));
+    const toDate = value => value && typeof value.toDate === "function" ? value.toDate() : (value instanceof Date ? value : null);
+    const formatDate = value => {
+      const date = toDate(value);
+      return date ? date.toLocaleString("om-ET", { dateStyle: "medium", timeStyle: "short" }) : "Guyyaan hin argamne";
+    };
+    const now = new Date();
+    const todayCount = members.filter(m => {
+      const date = toDate(m.createdAt);
+      return date && date.getFullYear() === now.getFullYear()
+        && date.getMonth() === now.getMonth() && date.getDate() === now.getDate();
+    }).length;
+    const totalEl = document.getElementById("adminTotalMembers");
+    const todayEl = document.getElementById("adminTodayMembers");
+    const updatedEl = document.getElementById("adminStatsUpdated");
+    if (totalEl) totalEl.textContent = String(members.length);
+    if (todayEl) todayEl.textContent = String(todayCount);
+    if (updatedEl) updatedEl.textContent = "Yeroo haaromfame: " + now.toLocaleString("om-ET");
+    if (memberList) memberList.innerHTML = result.empty ? "Miseensi hin galmoofne." : members
+      .sort((a, b) => (toDate(b.createdAt)?.getTime() || 0) - (toDate(a.createdAt)?.getTime() || 0))
+      .map(m => '<div class="listitem"><b>' + escMember(m.fullName || "Maqaa hin qabu") + '</b><div class="small">' + escMember(m.phone) + ' • ' + escMember(m.email) + '</div><div class="admin-date">Guyyaa galmee: ' + escMember(formatDate(m.createdAt)) + '</div></div>').join("");
+    if (result.empty) { target.textContent = "Miseensi hin galmoofne."; return; }
+    target.innerHTML = result.docs.map(memberDoc => {
+      const m = memberDoc.data();
+      const esc = v => String(v || "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+      const currentSector = allowedSectors.includes(m.sector) ? m.sector : "";
+      const options = '<option value="">Seektara filadhu</option>' + allowedSectors.map(sector =>
+        '<option value="' + esc(sector) + '"' + (sector === currentSector ? " selected" : "") + '>' + esc(sector) + '</option>'
+      ).join("");
+      return '<div class="listitem"><b>' + esc(m.fullName || "Maqaa hin qabu") + '</b><div class="small">' + esc(m.email) + ' • ' + esc(m.phone) + '</div><div class="field"><label>Seektara amma: ' + esc(currentSector || "Hin filatamne") + '</label><select id="sector-' + esc(memberDoc.id) + '" style="width:100%;padding:11px;border:1px solid #d7e1d8;border-radius:10px;background:white">' + options + '</select></div><button class="btn full" onclick="assignMemberSector(\'' + esc(memberDoc.id) + '\')">Seektara ramadi</button></div>';
+    }).join("");
+  } catch (error) {
+    console.error(error);
+    target.textContent = error.code === "permission-denied"
+      ? "Dubbisuu hin dandeenye. Firestore Rules fi mirga admin ilaali."
+      : "Miseensota fe'uun hin milkoofne: " + error.message;
+  }
+};
+
+window.assignMemberSector = async function (memberId) {
+  const user = auth.currentUser;
+  const selector = document.getElementById("sector-" + memberId);
+  if (!user || !selector) return;
+  const sector = selector.value;
+  if (!allowedSectors.includes(sector)) { alert("Seektara keessaa tokko filadhu."); return; }
+  try {
+    if (!(await isCurrentUserAdmin(user))) { alert("Mirga admin hin qabdu."); return; }
+    await updateDoc(doc(db, "members", memberId), { sector });
+    alert("Seektarri miseensaaf milkaa'inaan ramadame.");
+    if (window.loadAdminMembers) await window.loadAdminMembers();
+  } catch (error) {
+    console.error(error);
+    alert(error.code === "permission-denied"
+      ? "Ramaduun hin milkoofne. Mirga admin fi Firestore Rules sirreessi."
+      : "Dogoggorri uumame: " + error.message);
+  }
+};
+
+// Beeksisawwan Firestore: miseensonni seename hundi ni dubbisu; admin qofa maxxansa/haqa.
+window.firebaseLoadNews = async function () {
+  const allNews = document.getElementById("allNews");
+  const homeNews = document.getElementById("homeNews");
+  if (!allNews || !homeNews) return;
+  if (!auth.currentUser) {
+    allNews.textContent = "Beeksisa ilaaluuf seeni.";
+    homeNews.textContent = "Beeksisa ilaaluuf seeni.";
+    return;
+  }
+  try {
+    const snap = await getDocs(collection(db, "announcements"));
+    const items = snap.docs.map(d => ({ id: d.id, ...d.data() }))
+      .sort((a, b) => {
+        const at = a.createdAt?.toMillis ? a.createdAt.toMillis() : 0;
+        const bt = b.createdAt?.toMillis ? b.createdAt.toMillis() : 0;
+        return bt - at;
+      });
+    const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+    const admin = await isCurrentUserAdmin(auth.currentUser);
+    allNews.innerHTML = items.length ? items.map(x => {
+      const imageUrl = /^https:\/\//i.test(x.image || "") ? x.image       return `<div class="listitem"><b>${esc(x.title)}</b><div class="small">${esc(x.dateText || "Beeksisa")} • ${esc(x.by || "")}</div><p class="muted">${esc(x.body)}</p>${imageUrl ? `<img src="${esc(imageUrl)}" alt="Suuraa beeksisaa" style="width:100%;border-radius:10px" onerror="this.style.display='none'">` : ""}${admin ? `<button class="btn red full" style="margin-top:8px" onclick="deleteAnnouncement('${esc(x.id)}')">Beeksisa haqi</button>` : ""}</div>`;
+    }).join("") : '<p class="muted">Beeksisni hin jiru.</p>';
+    homeNews.innerHTML = items.length ? `<b>${esc(items[0].title)}</b><p class="muted">${esc(items[0].body)}</p>` : "Ammaaf beeksisni hin jiru.";
+    if (window.applyAppLanguage) window.applyAppLanguage();
+  } catch (error) {
+    console.error(error);
+    allNews.textContent = error.code === "permission-denied"
+      ? "Beeksisa dubbisuuf Firestore Rules sirreessi."
+      : "Beeksisa fe'uun hin milkoofne: " + error.message;
+    homeNews.textContent = "Beeksisa fe'uun hin milkoofne.";
+  }
+};
+
+window.firebasePublishNews = async function () {
+  const user = auth.currentUser;
+  if (!user) { alert("Dura seeni."); return; }
+  try {
+    if (!(await isCurrentUserAdmin(user))) { alert("Admin qofa beeksisa maxxansuu danda'a."); return; }
+    const title = document.getElementById("newsTitle").value.trim();
+    const body = document.getElementById("newsText").value.trim();
+    const image = document.getElementById("newsImage").value.trim();
+    if (!title || !body) { alert("Mata duree fi ibsa guuti."); return; }
+    if (image && !/^https:\/\//i.test(image)) { alert("URL suuraa https:// irraa jalqabuu qaba."); return; }
+    await addDoc(collection(db, "announcements"), {
+      title, body, image, by: user.email || "Admin",
+      dateText: new Date().toLocaleString(),
+      createdAt: serverTimestamp()
+    });
+    document.getElementById("newsTitle").value = "";
+    document.getElementById("newsText").value = "";
+    document.getElementById("newsImage").value = "";
+    await window.firebaseLoadNews();
+    alert("Beeksisni Firestore keessatti maxxanfame.");
+  } catch (error) {
+    console.error(error);
+    alert(error.code === "permission-denied"
+      ? "Maxxansuun hin milkoofne. Firestore Rules fi mirga Admin ilaali."
+      : "Dogoggorri uumame: " + error.message);
+  }
+};
+
+window.deleteAnnouncement = async function (announcementId) {
+  const user = auth.currentUser;
+  if (!user || !confirm("Beeksisa kana haquu barbaaddaa?")) return;
+  try {
+    if (!(await isCurrentUserAdmin(user))) { alert("Admin qofa beeksisa haquu danda'a."); return; }
+    await deleteDoc(doc(db, "announcements", announcementId));
+    await window.firebaseLoadNews();
+    alert("Beeksisni haqameera.");
+  } catch (error) {
+    console.error(error);
+    alert(error.code === "permission-denied"
+      ? "Haqiinsa hin milkoofne. Firestore Rules ilaali."
+      : "Beeksisa haquun hin milkoofne: " + error.message);
+  }
+};
+
+window.firebaseLogout = async function () {
+  try { await signOut(auth); }
+  catch (error) { console.error("Firebase sign out failed:", error); }
+};
+</script>
+
+</body></html>
